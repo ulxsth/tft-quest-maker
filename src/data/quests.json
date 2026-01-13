@@ -1,0 +1,10 @@
+[
+  { "id": "u1", "type": "unit", "text": "ジンクスを使用する", "difficulty": 1 },
+  { "id": "u2", "type": "unit", "text": "ヴァイを使用する", "difficulty": 1 },
+  { "id": "u3", "type": "unit", "text": "ジェイスを使用する", "difficulty": 2 },
+  { "id": "u4", "type": "unit", "text": "エコーを使用する", "difficulty": 2 },
+  { "id": "s1", "type": "synergy", "text": "エンフォーサー(2)を発動する", "difficulty": 1 },
+  { "id": "s2", "type": "synergy", "text": "ケミテック(3)を発動する", "difficulty": 1 },
+  { "id": "s3", "type": "synergy", "text": "ブルーザー(2)を発動する", "difficulty": 1 },
+  { "id": "s4", "type": "synergy", "text": "スナイパー(2)を発動する", "difficulty": 1 }
+]

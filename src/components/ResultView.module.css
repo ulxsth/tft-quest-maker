@@ -1,0 +1,153 @@
+.container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 2rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.title {
+  font-size: 2rem;
+  background: linear-gradient(to right, #fbbf24, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  text-shadow: 0 0 20px rgba(251, 191, 36, 0.3);
+}
+
+.revealAllButton {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.revealAllButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.playerCard {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  backdrop-filter: blur(10px);
+}
+
+.playerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.5rem;
+}
+
+.playerName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e2e8f0;
+}
+
+.playerRank {
+  font-size: 0.875rem;
+  color: #94a3b8;
+}
+
+.questList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.questItem {
+  position: relative;
+  height: 80px; /* Reduced fixed height */
+  perspective: 1000px;
+  cursor: pointer;
+}
+
+.cardFront,
+.cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.cardFront {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+  border: 2px solid #334155;
+  font-size: 1.5rem;
+  color: #475569;
+  font-weight: bold;
+}
+
+.cardBack {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  transform: rotateY(180deg);
+  border: 1px solid #60a5fa;
+  flex-direction: column;
+  padding: 0.5rem;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+}
+
+.questItem.revealed .cardFront {
+  transform: rotateY(180deg);
+}
+
+.questItem.revealed .cardBack {
+  transform: rotateY(360deg);
+}
+
+/* Specific styling for quest types if needed */
+/* .quest-type-synergy { color: #fcd34d; } */
+/* .quest-type-unit { color: #fff; } */
+
+.difficulty {
+  font-size: 0.75rem;
+  color: #fcd34d;
+  margin-top: 0.25rem;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+}
+
+.retryButton {
+  background: transparent;
+  border: 2px solid #94a3b8;
+  color: #94a3b8;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.retryButton:hover {
+  border-color: #cbd5e1;
+  color: #cbd5e1;
+}
